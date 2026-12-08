@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:09:13Z",
+  "generated_at": "2026-12-08T18:14:44Z",
   "sample_data": false,
   "source": "Federal Reserve Bank of St. Louis FRED",
   "series": {
@@ -46691,7 +46691,7 @@
       "direction": "lower",
       "source": "FRED: DFF",
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "value": 3.89
       },
       "monthly": [
@@ -56260,12 +56260,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 3.880625,
+          "value": 3.880769,
           "mom": null,
-          "qoq": 5.8143,
-          "yoy": -0.3746,
+          "qoq": 5.8182,
+          "yoy": -0.3709,
           "recession": 0,
-          "last_value": 3.880625
+          "last_value": 3.880769
         }
       ]
     },
@@ -68346,8 +68346,8 @@
       "direction": "lower",
       "source": "FRED: GASREGW",
       "latest": {
-        "date": "2026-11-30",
-        "value": 3.505
+        "date": "2026-12-07",
+        "value": 3.464
       },
       "monthly": [
         {
@@ -71837,6 +71837,14 @@
           "qoq": -5.865,
           "yoy": 25.2664,
           "recession": 0
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.464,
+          "mom": -9.3194,
+          "qoq": -20.4547,
+          "yoy": 19.6794,
+          "recession": 0
         }
       ],
       "quarterly": [
@@ -73147,12 +73155,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 4.037556,
+          "value": 3.9802,
           "mom": null,
-          "qoq": -1.7773,
-          "yoy": 34.9,
+          "qoq": -3.1726,
+          "yoy": 32.9836,
           "recession": 0,
-          "last_value": 4.037556
+          "last_value": 3.9802
         }
       ]
     },
