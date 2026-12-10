@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T20:48:48Z",
+  "generated_at": "2026-12-10T22:32:50Z",
   "sample_data": false,
   "source": "Federal Reserve Bank of St. Louis FRED",
   "series": {
@@ -12,8 +12,8 @@
       "direction": "lower",
       "source": "FRED: CPIAUCSL",
       "latest": {
-        "date": "2026-10-01",
-        "value": 337.476
+        "date": "2026-11-01",
+        "value": 337.196
       },
       "monthly": [
         {
@@ -7671,6 +7671,14 @@
           "qoq": 1.4011,
           "yoy": 4.0806,
           "recession": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 337.196,
+          "mom": -0.083,
+          "qoq": 0.9173,
+          "yoy": 3.7325,
+          "recession": 0
         }
       ],
       "quarterly": [
@@ -10547,12 +10555,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 337.476,
+          "value": 337.336,
           "mom": null,
-          "qoq": 0.9156,
-          "yoy": 3.6643,
+          "qoq": 0.8738,
+          "yoy": 3.6213,
           "recession": 0,
-          "last_value": 337.476
+          "last_value": 337.336
         }
       ]
     },
@@ -10564,8 +10572,8 @@
       "direction": "lower",
       "source": "FRED: CPILFESL",
       "latest": {
-        "date": "2026-10-01",
-        "value": 339.9
+        "date": "2026-11-01",
+        "value": 340.732
       },
       "monthly": [
         {
@@ -17263,6 +17271,14 @@
           "qoq": 0.9237,
           "yoy": 2.8697,
           "recession": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 340.732,
+          "mom": 0.2448,
+          "qoq": 0.8784,
+          "yoy": 2.9268,
+          "recession": 0
         }
       ],
       "quarterly": [
@@ -19779,12 +19795,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 339.9,
+          "value": 340.316,
           "mom": null,
-          "qoq": 0.6167,
-          "yoy": 2.5561,
+          "qoq": 0.7398,
+          "yoy": 2.6816,
           "recession": 0,
-          "last_value": 339.9
+          "last_value": 340.316
         }
       ]
     },
@@ -46691,7 +46707,7 @@
       "direction": "lower",
       "source": "FRED: DFF",
       "latest": {
-        "date": "2026-12-07",
+        "date": "2026-12-09",
         "value": 3.89
       },
       "monthly": [
@@ -56260,12 +56276,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 3.881176,
+          "value": 3.881429,
           "mom": null,
-          "qoq": 5.8294,
-          "yoy": -0.3605,
+          "qoq": 5.8362,
+          "yoy": -0.354,
           "recession": 0,
-          "last_value": 3.881176
+          "last_value": 3.881429
         }
       ]
     },
@@ -56277,8 +56293,8 @@
       "direction": "lower",
       "source": "FRED: MORTGAGE30US",
       "latest": {
-        "date": "2026-12-03",
-        "value": 7.21
+        "date": "2026-12-10",
+        "value": 7.23
       },
       "monthly": [
         {
@@ -61627,10 +61643,10 @@
         },
         {
           "date": "2026-12-01",
-          "value": 7.21,
-          "mom": 0.2085,
-          "qoq": 5.0638,
-          "yoy": 16.4782,
+          "value": 7.22,
+          "mom": 0.3475,
+          "qoq": 5.2095,
+          "yoy": 16.6397,
           "recession": 0
         }
       ],
@@ -63635,12 +63651,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 7.263,
+          "value": 7.26,
           "mom": null,
-          "qoq": 8.7401,
-          "yoy": 16.6479,
+          "qoq": 8.6952,
+          "yoy": 16.5997,
           "recession": 0,
-          "last_value": 7.263
+          "last_value": 7.26
         }
       ]
     },
@@ -63652,8 +63668,8 @@
       "direction": "lower",
       "source": "FRED: MORTGAGE15US",
       "latest": {
-        "date": "2026-12-03",
-        "value": 6.5
+        "date": "2026-12-10",
+        "value": 6.51
       },
       "monthly": [
         {
@@ -67050,10 +67066,10 @@
         },
         {
           "date": "2026-12-01",
-          "value": 6.5,
-          "mom": -0.8391,
-          "qoq": 4.7965,
-          "yoy": 18.6564,
+          "value": 6.505,
+          "mom": -0.7628,
+          "qoq": 4.8771,
+          "yoy": 18.7477,
           "recession": 0
         }
       ],
@@ -68329,12 +68345,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 6.604,
+          "value": 6.595455,
           "mom": null,
-          "qoq": 9.715,
-          "yoy": 20.2601,
+          "qoq": 9.573,
+          "yoy": 20.1045,
           "recession": 0,
-          "last_value": 6.604
+          "last_value": 6.595455
         }
       ]
     },
