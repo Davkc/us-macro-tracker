@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:32:50Z",
+  "generated_at": "2026-12-11T23:21:54Z",
   "sample_data": false,
   "source": "Federal Reserve Bank of St. Louis FRED",
   "series": {
@@ -46707,8 +46707,8 @@
       "direction": "lower",
       "source": "FRED: DFF",
       "latest": {
-        "date": "2026-12-09",
-        "value": 3.89
+        "date": "2026-12-10",
+        "value": 4.14
       },
       "monthly": [
         {
@@ -53665,10 +53665,10 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.89,
-          "mom": 0.2491,
-          "qoq": 3.8256,
-          "yoy": 4.5518,
+          "value": 3.915,
+          "mom": 0.8934,
+          "qoq": 4.4929,
+          "yoy": 5.2237,
           "recession": 0
         }
       ],
@@ -56276,12 +56276,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 3.881429,
+          "value": 3.88507,
           "mom": null,
-          "qoq": 5.8362,
-          "yoy": -0.354,
+          "qoq": 5.9355,
+          "yoy": -0.2605,
           "recession": 0,
-          "last_value": 3.881429
+          "last_value": 3.88507
         }
       ]
     },
