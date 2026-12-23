@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:54:58Z",
+  "generated_at": "2026-12-23T13:40:38Z",
   "sample_data": false,
   "source": "Federal Reserve Bank of St. Louis FRED",
   "series": {
@@ -46723,7 +46723,7 @@
       "direction": "lower",
       "source": "FRED: DFF",
       "latest": {
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "value": 4.14
       },
       "monthly": [
@@ -53681,10 +53681,10 @@
         },
         {
           "date": "2026-12-01",
-          "value": 4.015,
-          "mom": 3.4705,
-          "qoq": 7.1619,
-          "yoy": 7.9114,
+          "value": 4.032857,
+          "mom": 3.9307,
+          "qoq": 7.6385,
+          "yoy": 8.3913,
           "recession": 0
         }
       ],
@@ -56292,12 +56292,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 3.910886,
+          "value": 3.919268,
           "mom": null,
-          "qoq": 6.6395,
-          "yoy": 0.4023,
+          "qoq": 6.868,
+          "yoy": 0.6174,
           "recession": 0,
-          "last_value": 3.910886
+          "last_value": 3.919268
         }
       ]
     },
@@ -68378,8 +68378,8 @@
       "direction": "lower",
       "source": "FRED: GASREGW",
       "latest": {
-        "date": "2026-12-14",
-        "value": 3.393
+        "date": "2026-12-21",
+        "value": 3.324
       },
       "monthly": [
         {
@@ -71872,10 +71872,10 @@
         },
         {
           "date": "2026-12-01",
-          "value": 3.4285,
-          "mom": -10.2487,
-          "qoq": -21.2699,
-          "yoy": 18.4529,
+          "value": 3.393667,
+          "mom": -11.1606,
+          "qoq": -22.0698,
+          "yoy": 17.2494,
           "recession": 0
         }
       ],
@@ -73187,12 +73187,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 3.926818,
+          "value": 3.876583,
           "mom": null,
-          "qoq": -4.4713,
-          "yoy": 31.2001,
+          "qoq": -5.6934,
+          "yoy": 29.5217,
           "recession": 0,
-          "last_value": 3.926818
+          "last_value": 3.876583
         }
       ]
     },
