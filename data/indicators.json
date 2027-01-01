@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:26:28Z",
+  "generated_at": "2027-01-01T14:53:55Z",
   "sample_data": false,
   "source": "Federal Reserve Bank of St. Louis FRED",
   "series": {
@@ -46723,7 +46723,7 @@
       "direction": "lower",
       "source": "FRED: DFF",
       "latest": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "value": 4.14
       },
       "monthly": [
@@ -53681,10 +53681,10 @@
         },
         {
           "date": "2026-12-01",
-          "value": 4.062414,
-          "mom": 4.6924,
-          "qoq": 8.4274,
-          "yoy": 9.1857,
+          "value": 4.065,
+          "mom": 4.759,
+          "qoq": 8.4964,
+          "yoy": 9.2552,
           "recession": 0
         }
       ],
@@ -56292,12 +56292,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 3.938889,
+          "value": 3.941099,
           "mom": null,
-          "qoq": 7.403,
-          "yoy": 1.1212,
+          "qoq": 7.4633,
+          "yoy": 1.1779,
           "recession": 0,
-          "last_value": 3.938889
+          "last_value": 3.941099
         }
       ]
     },
@@ -56309,8 +56309,8 @@
       "direction": "lower",
       "source": "FRED: MORTGAGE30US",
       "latest": {
-        "date": "2026-12-24",
-        "value": 7.21
+        "date": "2026-12-31",
+        "value": 7.25
       },
       "monthly": [
         {
@@ -61659,10 +61659,10 @@
         },
         {
           "date": "2026-12-01",
-          "value": 7.2,
-          "mom": 0.0695,
-          "qoq": 4.918,
-          "yoy": 16.3166,
+          "value": 7.21,
+          "mom": 0.2085,
+          "qoq": 5.0638,
+          "yoy": 16.4782,
           "recession": 0
         }
       ],
@@ -63667,12 +63667,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 7.247692,
+          "value": 7.247857,
           "mom": null,
-          "qoq": 8.5109,
-          "yoy": 16.4021,
+          "qoq": 8.5134,
+          "yoy": 16.4047,
           "recession": 0,
-          "last_value": 7.247692
+          "last_value": 7.247857
         }
       ]
     },
@@ -63684,8 +63684,8 @@
       "direction": "lower",
       "source": "FRED: MORTGAGE15US",
       "latest": {
-        "date": "2026-12-24",
-        "value": 6.59
+        "date": "2026-12-31",
+        "value": 6.63
       },
       "monthly": [
         {
@@ -67082,10 +67082,10 @@
         },
         {
           "date": "2026-12-01",
-          "value": 6.5375,
-          "mom": -0.267,
-          "qoq": 5.401,
-          "yoy": 19.341,
+          "value": 6.556,
+          "mom": 0.0153,
+          "qoq": 5.6993,
+          "yoy": 19.6787,
           "recession": 0
         }
       ],
@@ -68361,12 +68361,12 @@
         },
         {
           "date": "2026-10-01",
-          "value": 6.591538,
+          "value": 6.594286,
           "mom": null,
-          "qoq": 9.508,
-          "yoy": 20.0332,
+          "qoq": 9.5536,
+          "yoy": 20.0832,
           "recession": 0,
-          "last_value": 6.591538
+          "last_value": 6.594286
         }
       ]
     },
